@@ -407,3 +407,6 @@ h1 {
 .category-filter-select option {
     padding: 10px;
 }
+/* Nordic Sage Theme */
+body{background:#f0f4f1 !important;color:#1f2937 !important}
+button,.btn-primary{background:#15803d !important;border-color:#15803d !important}
